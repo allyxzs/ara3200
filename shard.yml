@@ -1,0 +1,10 @@
+name: ara3200
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Carpentry Project Planner — plans how much oak board a carpentry project needs, with waste allowance and cost (ARA 3200, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3200:
+    main: src/main.cr
