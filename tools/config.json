@@ -1,0 +1,33 @@
+{
+ "n": 3200,
+ "name": "Carpentry Project Planner",
+ "function": "plans how much oak board a carpentry project needs, with waste allowance and cost",
+ "palette": "#d97706",
+ "layout": "rail",
+ "port": 32000,
+ "defaults": [
+  12.0,
+  0.84,
+  12.0,
+  38.0
+ ],
+ "result": [
+  5.0,
+  190.0,
+  10.08,
+  9.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of oak board"
+ ],
+ "outputs": [
+  "boards to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M10 70 L110 30 L110 55 L20 90 Z\" fill=\"#d97706\" opacity=\".85\"/><circle cx=\"28\" cy=\"78\" r=\"9\" fill=\"#0b0f14\"/></svg>"
+}
